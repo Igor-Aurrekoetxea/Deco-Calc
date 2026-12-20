@@ -1,0 +1,12 @@
+Deco Simulator v1.1 — USO EXCLUSIVAMENTE EDUCATIVO.
+No utilizar para planificar ni realizar inmersiones reales.
+
+Windows: abrir el HTML autónomo con Edge, Chrome o Firefox.
+iPhone: abrir la web privada en Safari; Compartir > Añadir a pantalla de inicio.
+URL: https://deco-simulator-igor.courageouscrane4.chatgpt.site
+La PWA necesita la primera carga con conexión; su disponibilidad fuera de línea depende del navegador.
+El ZIP contiene también los archivos de la PWA para un servidor web compatible.
+
+Cambios v1.1: vista resumida sin subdivisiones de tránsito, detalle completo con casilla de visualización; ppO2 de fondo y de mezclas deco configurables; profundidad máxima manual por gas en rejilla de 3 m; tiempo mínimo estacionario de cambio, 2 min por defecto.
+El cálculo con 0 min de cambio y los límites anteriores mantiene las seis comparaciones Bühlmann previas; no implica concordancia con MultiDeco.
+33 pruebas de software superadas. VPM y sucesivas pendientes. La concordancia matemática no demuestra seguridad fisiológica.
